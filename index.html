@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Namedly - Minhas Músicas</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { font-weight: bold; font-size: 1.5rem; }
+    nav a { margin-left: 2rem; text-decoration: none; }
+    .hero {
+      text-align: center;
+      margin: 4rem 0;
+    }
+    button {
+      padding: 0.75rem 1.5rem;
+      margin: 0 0.5rem;
+      border-radius: 2rem;
+      border: none;
+      cursor: pointer;
+    }
+    .cta { background: #1DB954; color: white; }
+    .secondary { background: #eee; }
+    .track {
+      background: #f5f5f5;
+      padding: 1rem;
+      margin: 1rem 0;
+      border-radius: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Namedly</div>
+    <nav>
+      <a href="#">Features</a>
+      <a href="#">Learn more</a>
+      <a href="#">Support</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <button class="secondary">Secondary</button>
+    <button class="cta">Call to action</button>
+  </div>
+
+  <section>
+    <div class="track">
+      <strong>🎵 Minha primeira música</strong>
+      <audio controls src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+    </div>
+    <div class="track">
+      <strong>🎵 Minha segunda música</strong>
+      <audio controls src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"></audio>
+    </div>
+  </section>
+</body>
+</html>
